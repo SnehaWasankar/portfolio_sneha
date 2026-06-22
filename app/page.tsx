@@ -41,16 +41,16 @@ const EXPERIENCES = [
     role: "Software Development Engineer",
     period: "Feb 2023 - Present",
     headerGradient: "linear-gradient(135deg, #1a56db 0%, #0d3b8e 100%)",
-    logo: "https://media.licdn.com/dms/image/v2/C560BAQF0Kq-FjCFUSA/company-logo_200_200/company-logo_200_200/0/1663580286290/jioplatforms_logo?e=1779926400&v=beta&t=bQdFtYiOJlCbvdHOmZDjm2jyeiDliHMqHTwdkHUadtA",
-    summary: "Built and owned scalable backend services processing 2M+ daily API calls. Reduced API response time by 60% via Redis caching and MongoDB indexing. Architected Kafka-driven workflows consolidating 80+ client APIs, and owned JWT-based SSO serving 800k+ daily transactions at p95 66ms.",
+    logo: "/jio-logo.png",
+    summary: "Built and owned scalable backend services, reduced API response time by 60% via Redis caching and MongoDB indexing. Architected Kafka-driven workflows consolidating client APIs, and owned JWT-based SSO serving 800k+ daily transactions at p95 latency of 66ms.",
   },
   {
     company: "Cognizant Technology Solutions",
     location: "Pune, MH",
     role: "Programmer Analyst",
-    period: "Jul 2022 - Jan 2023",
+    period: "Oct 2022 - Feb 2023",
     headerGradient: "linear-gradient(135deg, #00a9ce 0%, #003087 100%)",
-    logo: "https://media.licdn.com/dms/image/v2/D4E0BAQFZH4svu5BTZA/company-logo_200_200/B4EZk_EfNgHgAM-/0/1757699778309/cognizant_logo?e=1779926400&v=beta&t=ocPtbLhSNZXYCP5-oG9G7LAEsXv7yODkc2HHWCx3DF0",
+    logo: "/cognizant-logo.png",
     summary: "Refactored legacy codebase by removing duplicate logic and introducing reusable abstractions, lifting test coverage from 63% to 90% and significantly improving code reliability and maintainability.",
   },
 ];
@@ -142,8 +142,7 @@ export default function Home() {
             ))}
             <a
               href="/Sneha_Wasankar_Resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
+              download="Sneha_Wasankar_Resume.pdf"
               style={{ color: "var(--green)", borderColor: "var(--green)", fontFamily: "var(--font-fira-code)" }}
               className="text-sm border px-4 py-2 rounded hover:bg-[var(--green-tint)] transition-colors"
             >
@@ -186,8 +185,7 @@ export default function Home() {
             ))}
             <a
               href="/Sneha_Wasankar_Resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
+              download="Sneha_Wasankar_Resume.pdf"
               style={{ color: "var(--green)", borderColor: "var(--green)", fontFamily: "var(--font-fira-code)" }}
               className="text-sm border px-6 py-2 rounded hover:bg-[var(--green-tint)] transition-colors"
             >
@@ -268,12 +266,9 @@ export default function Home() {
             Backend Engineer specializing in scalable systems.
           </h2>
           <p style={{ color: "var(--slate)" }} className="max-w-lg mb-12 leading-relaxed">
-            Backend Engineer with ~4 years of experience building and owning scalable backend
-            services at Jio Platforms Limited, processing{" "}
-            <span style={{ color: "var(--lightest-slate)" }} className="font-medium">2M+ daily API calls</span>.
-            Deep expertise in event-driven systems (Kafka), caching infrastructure (Redis),
-            and production observability. Proven track record of reducing latency by{" "}
-            <span style={{ color: "var(--lightest-slate)" }} className="font-medium">60%</span>.
+            Backend Engineer with ~4 years of experience building scalable backend systems and distributed services at
+            Jio Platforms Limited. Experienced in event-driven architectures, API design, caching, and production observability,
+            with hands-on ownership of services from development and deployment, monitoring and optimization.
           </p>
           <div className="flex flex-wrap gap-4">
             <button
@@ -298,17 +293,10 @@ export default function Home() {
           <SectionHeading number="01" title="About Me" />
           <div className="mt-8">
             <p style={{ color: "var(--slate)" }} className="mb-4 leading-relaxed">
-              I&apos;m a Backend Engineer with ~4 years of experience specializing in the design, optimization,
-              and scaling of high-throughput microservices. Currently at{" "}
-              <span style={{ color: "var(--green)" }}>Jio Platforms Limited</span>, I own backend services
-              processing 2M+ daily API calls - from event-driven Kafka pipelines to JWT-based SSO
-              systems and Redis-optimized APIs.
+              I&apos;m a Backend Engineer with ~4 years of experience building scalable backend systems and distributed services at <span style={{ color: "var(--green)" }}>Jio Platforms Limited</span>. I specialize in event-driven architectures, API design, caching, and production observability, with hands-on ownership of services from development and deployment through monitoring and optimization.
             </p>
             <p style={{ color: "var(--slate)" }} className="mb-4 leading-relaxed">
-              I thrive on solving complex distributed systems problems, designing clean API contracts, and
-              championing production reliability. Proven ability to reduce latency by{" "}
-              <span style={{ color: "var(--lightest-slate)" }} className="font-medium">60%</span> and build
-              batch systems that handle thousands of records with zero downtime.
+              I thrive on designing robust distributed systems that handle enterprise-scale workloads, implementing clean API contracts, and ensuring production reliability. My approach combines deep technical expertise with a focus on system performance and maintainability.
             </p>
             <p style={{ color: "var(--slate)" }} className="mb-0 leading-relaxed">
               Outside of work, I contribute to open source tools, write deep-dive technical articles on
@@ -361,10 +349,10 @@ export default function Home() {
                       {jioExpanded && (
                         <ul className="mt-3 space-y-2">
                           {[
-                            "Consolidated 80+ client-specific APIs into two generic endpoints via internal payload transformation using Kafka, significantly reducing integration complexity and operational overhead.",
+                            "Built Apache Kafka-based event processing workflows for backend services, enabling asynchronoussystem integration, resilient message handling, and decoupled service communication.",
                             "Optimized a high-traffic API with Redis caching, MongoDB query tuning, and composite indexing — cutting response time from 30ms to 12ms (60% reduction).",
                             "Owned the token lifecycle service (short-lived token strategies, JWT-based SSO) serving 12+ internal microservices at p95 latency of 66ms.",
-                            "Leveraged APM insights and Kubernetes diagnostics to detect, resolve, and prevent production incidents for 100,000+ daily active users.",
+                            "Leveraged APM insights and Kubernetes diagnostics to detect, resolve, and prevent production incidents",
                             "Implemented a high-availability scheduled batch processing system handling ~2,000 records daily from Oracle DB during low-traffic windows, with failure capture in MongoDB and controlled retries with backoff.",
                           ].map((point, i) => (
                             <li key={i} className="flex gap-2 items-start">
@@ -602,7 +590,7 @@ export default function Home() {
             {/* University logo */}
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="https://media.licdn.com/dms/image/v2/C560BAQHl5RQxz3Q9Sg/company-logo_200_200/company-logo_200_200/0/1630629827542?e=1779926400&v=beta&t=AQoOXime_wDvsf46XQgLgnEkAm5MAsT8LdMwCfOGEmM"
+              src="/college-logo.png"
               alt="D.Y Patil College of Engineering"
               width={72}
               height={72}
@@ -662,6 +650,7 @@ export default function Home() {
           </p>
         </footer>
       </main>
+      
     </div>
   );
 }
